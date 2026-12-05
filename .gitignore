@@ -1,0 +1,26 @@
+# 运行时生成的东西
+config.json
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# 开发用截图
+预览*.png
+运行中.png
+vis_*.png
+桌面实测.png
+全屏缩略.png
+底部站位.png
+有声版.png
+# 素材源文件
+assets/raw/
+
+# 开发截图
+已启动.png
